@@ -7,11 +7,13 @@ import Button from "@/components/ui/Button";
 export default function Hero() {
   return (
     <header
-      className="relative min-h-screen bg-cover bg-center flex flex-col items-center text-white overflow-hidden"
+      className="relative min-h-screen bg-cover px-0 bg-center flex flex-col items-center text-white overflow-hidden"
       style={{
         backgroundImage: "url('/images/hero.png')",
       }}
     >
+
+    
 
       <Navbar />
 
